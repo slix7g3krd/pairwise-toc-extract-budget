@@ -1,0 +1,7 @@
+# 核心目录引擎（ai/toc/core.py、ai/pipeline.py）仅使用 Python 标准库。
+# 以下依赖仅用于真实 PDF 提取/大纲写出/独立校验与样书 PDF 生成，
+# 本机评测环境已安装；缺失时 tests 与 scripts/selfcheck.py 的 PDF 段自动跳过。
+pymupdf>=1.24
+pypdf>=4.0
+reportlab>=4.0
+pytest>=8.0
